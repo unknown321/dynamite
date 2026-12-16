@@ -1,6 +1,9 @@
 dynamite
 ===
 
+> [!IMPORTANT]
+> This project is no longer maintained
+
 dynamite is a 2 player co-op mod for Metal Gear Solid V: The Phantom Pain in early development stage.
 
 > [!WARNING]
